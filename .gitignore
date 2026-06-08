@@ -1,0 +1,12 @@
+node_modules
+dist
+node-portable
+node-portable.zip
+dev-server.log
+.env
+.env.*
+!.env.example
+.DS_Store
+*.local
+coverage
+*.tsbuildinfo
